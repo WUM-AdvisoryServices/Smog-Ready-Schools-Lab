@@ -1,0 +1,8 @@
+indicator,record_type,numerator,denominator,value,unit,notes
+School 1 notice time,synthetic,,,16,minutes,Fictional exercise
+School 2 notice time,synthetic,,,24,minutes,Fictional exercise
+School 3 notice time,synthetic,,,38,minutes,Fictional exercise
+Median notice time,synthetic,,,24,minutes,"Median of 16, 24 and 38"
+Notices within 30 minutes,synthetic,2,3,66.7,percent,Two of three drills
+Simulated acknowledgement,synthetic,45,50,90,percent,One school rehearsal
+High priority actions closed,synthetic,3,4,75,percent,One fictional follow-up
