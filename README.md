@@ -27,3 +27,14 @@ Each 41-second video has a fictional scenario, knowledge check, and next action.
 Confirm current district and provincial instructions, who is authorized to change school operations, and the approved health and emergency escalation route. Air Quality Index readings inform planning. Use the current applicable official instruction for school closures, reopening, and operational restrictions. Use invented examples in public contributions and keep real pupil, family, and health records in approved school systems.
 
 [Official sources and limitations](REFERENCES.md) · [WUM project portfolio](https://wum-advisory.vercel.app/#/projects)
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FSmog-Ready-Schools-Lab%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FSmog-Ready-Schools-Lab%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning categories and sources are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.
